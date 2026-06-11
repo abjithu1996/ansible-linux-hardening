@@ -1,0 +1,11 @@
+Hostname: {{ ansible_hostname }}
+
+OS: {{ ansible_distribution }} {{ ansible_distribution_version }}
+
+Kernel: {{ ansible_kernel }}
+
+IP Address: {{ ansible_default_ipv4.address }}
+
+CPU Cores: {{ ansible_processor_cores }}
+
+Memory: {{ ansible_memtotal_mb }} MB

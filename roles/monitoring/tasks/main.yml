@@ -1,0 +1,13 @@
+---
+- name: Install monitoring and troubleshooting tools
+  apt:
+    name:
+      - htop
+      - curl
+      - wget
+      - net-tools
+      - tree
+      - git
+      - unzip
+    state: present
+    update_cache: yes

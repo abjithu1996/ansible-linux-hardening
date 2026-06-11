@@ -1,0 +1,8 @@
+---
+- name: Create devops user
+  user:
+    name: devops
+    groups: sudo
+    append: yes
+    shell: /bin/bash
+    state: present

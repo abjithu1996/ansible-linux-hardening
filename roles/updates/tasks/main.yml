@@ -1,0 +1,9 @@
+---
+- name: Install unattended upgrades
+  apt:
+    name: unattended-upgrades
+    state: present
+    update_cache: yes
+
+- name: Enable unattended upgrades
+  command: dpkg-reconfigure -f noninteractive unattended-upgrades

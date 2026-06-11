@@ -1,0 +1,6 @@
+---
+- name: Generate system information report
+  template:
+    src: system_info.j2
+    dest: /tmp/system_info.txt
+    mode: '0644'

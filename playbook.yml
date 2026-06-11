@@ -1,0 +1,11 @@
+---
+- hosts: all
+  become: yes
+
+  roles:
+    - users
+    - ssh
+    - firewall
+    - updates
+    - monitoring
+    - system_info_tasks

@@ -1,0 +1,5 @@
+[servers]
+192.168.0.103
+
+[servers:vars]
+ansible_user=abhi
